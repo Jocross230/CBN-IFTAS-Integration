@@ -1,0 +1,6 @@
+@IFTASIntegration_HostAddress = http://localhost:5029
+
+GET {{IFTASIntegration_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
